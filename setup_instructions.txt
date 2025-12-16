@@ -1,0 +1,14 @@
+Установка зависимостей:
+pip install -r requirements.txt
+
+Установка браузеров для Playwright:
+playwright install chromium
+
+Настройка Telegram:
+1. Получите chat_id пользователей (можно через @userinfobot)
+2. Добавьте chat_ids в конфигурацию в main.py:
+   telegram_chat_ids=["123456789", "987654321"]
+
+Запуск:
+python main.py
+

@@ -1,0 +1,5 @@
+aiohttp==3.9.1
+selectolax==0.3.17
+pydantic==2.5.3
+playwright==1.40.0
+
