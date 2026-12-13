@@ -1,3 +1,4 @@
+import os
 import asyncio
 import logging
 import signal
@@ -146,8 +147,8 @@ async def main():
         monitor_url="https://www.avito.ru/sankt-peterburg/telefony/mobile-ASgBAgICAUSwwQ2I_Dc",
         request_delay=0.1,
         check_interval=6.0,
-        telegram_bot_token="8271980097:AAH2-b3pqhparyBB2TqMpGHdNLcD36Nl_t4",
-        telegram_chat_ids=["5647814502"],  # Ваш chat_id
+        telegram_bot_token=os.environ["TELEGRAM_BOT_TOKEN"],
+        telegram_chat_ids=[os.environ["TELEGRAM_CHAT_ID"]],  # Ваш chat_id
         use_browser=True
     )
 
